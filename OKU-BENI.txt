@@ -45,3 +45,9 @@ DAVET LİNKİ (21 Kasım 2026) — üreticiden bağımsız, elle duran dosyalar
                                    "Digital Asset Links JSON"daki SHA-256 parmak izlerini buraya yaz (iki satır: Play imzası + yükleme anahtarı).
   .well-known/apple-app-site-association   iOS Universal Links: TEAMID yerine Apple Developer Team ID (Apple hesabı açılınca).
   build.mjs bu dosyalara dokunmaz. .nojekyll sayesinde .well-known yayınlanır.
+
+İNDİRME LİNKİ (6 Aralık 2026) — üreticiden bağımsız, elle duran dosya
+  indir/index.html                 https://foamgaming.com/indir  → iPhone/iPad: App Store, Android: Google Play,
+                                   bilgisayar: iki mağaza butonu + ekran görüntüleri (dil tarayıcıya göre TR/EN)
+                                   Kaynak takibi: /indir?s=instagram → Play'e utm_source=instagram gider
+                                   (Play Console → Kullanıcı edinme raporunda görünür)

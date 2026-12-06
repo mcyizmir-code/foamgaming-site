@@ -116,10 +116,11 @@ section.tight { padding-top: 10px; }
 .game-art { aspect-ratio: 1024 / 500; overflow: hidden; background: var(--bg2); }
 .game-art img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
 .game-card:hover .game-art img { transform: scale(1.04); }
-.game-body { padding: 0 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.game-body { position: relative; z-index: 1; padding: 0 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .game-head { display: flex; align-items: flex-end; gap: 14px; }
 .game-card .game-head { margin-top: -30px; }
-.gicon { width: 72px; height: 72px; border-radius: 22%; box-shadow: 0 8px 20px rgba(0, 0, 0, .5); border: 3px solid var(--card); flex: none; }
+.gicon { width: 72px; height: 72px; border-radius: 22%; box-shadow: 0 8px 20px rgba(0, 0, 0, .5); border: 3px solid var(--card); flex: none; transition: transform .25s, box-shadow .25s; }
+.game-card:hover .gicon { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(0, 0, 0, .55), 0 0 0 2px var(--gc); }
 .game-head h3 { font-size: 1.35rem; font-weight: 900; line-height: 1.2; }
 .game-head h3 a { text-decoration: none; }
 .game-body p { color: var(--muted); flex: 1; }
@@ -244,7 +245,7 @@ section.tight { padding-top: 10px; }
 .press-game { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
 .press-feat { width: 100%; aspect-ratio: 1024 / 500; object-fit: cover; }
 .press-body { padding: 0 22px 22px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; flex: 1; }
-.press-body .game-head { margin-top: -30px; }
+.press-body .game-head { position: relative; z-index: 1; margin-top: -30px; }
 .press-body > p:first-of-type { color: var(--muted); flex: 1; }
 
 /* ---------- Legal ---------- */

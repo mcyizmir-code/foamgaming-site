@@ -30,7 +30,7 @@ export const GAMES = [
     color: "#fbbf24",
     status: "live",
     googlePlay: "https://play.google.com/store/apps/details?id=com.foamgaming.findorfill",
-    appStore: "",
+    appStore: "https://apps.apple.com/app/id6843257000",
     tr: {
       name: "Find or Fill",
       tagline: "İki kişilik online sayı düellosu",

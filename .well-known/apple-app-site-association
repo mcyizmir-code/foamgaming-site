@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["TEAMID.com.foamgaming.findorfill"],
+        "appIDs": ["99AL2LSDJ9.com.foamgaming.findorfill"],
         "components": [{ "/": "/join/*", "comment": "Find or Fill davet bağlantısı" }]
       }
     ]
